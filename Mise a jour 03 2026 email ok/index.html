@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Cryo Cleaning — Nettoyage Cryogénique & Aérogommage | Grand Ouest</title>
+  <meta name="description" content="Spécialiste du nettoyage cryogénique CO₂ et aérogommage à Erdre-en-Anjou (49). Interventions rapides dans tout le Grand Ouest. Devis gratuit sous 24h." />
+  <link rel="canonical" href="https://www.cryocleaning.fr/" />
+  <meta property="og:title" content="Cryo Cleaning — Nettoyage Cryogénique & Aérogommage" />
+  <meta property="og:description" content="Spécialiste du nettoyage cryogénique CO₂ et aérogommage à Erdre-en-Anjou. Interventions rapides dans tout le Grand Ouest. Devis gratuit sous 24h." />
+  <meta property="og:url" content="https://www.cryocleaning.fr/" />
+  <meta property="og:type" content="website" />
+  <link rel="sitemap" href="/sitemap.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Barlow+Condensed:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"LocalBusiness",
+    "name":"Cryo Cleaning",
+    "legalName":"SASU Cryo Cleaning",
+    "description":"Spécialiste du nettoyage cryogénique par projection de pellets CO₂ et aérogommage pour l'industrie, l'agroalimentaire, l'automobile et les sinistres dans le Grand Ouest.",
+    "url":"https://www.cryocleaning.fr",
+    "telephone":"+33767472021",
+    "address":{"@type":"PostalAddress","streetAddress":"Le Grand Moulin","addressLocality":"Erdre-en-Anjou","postalCode":"49220","addressRegion":"Pays de la Loire","addressCountry":"FR"},
+    "areaServed":["Pays de la Loire","Bretagne","Normandie","Nouvelle-Aquitaine"],
+    "aggregateRating":{"@type":"AggregateRating","ratingValue":"5","reviewCount":"8"}
+  }
+  </script>
+  <style>
+    :root {
+      --black: #04080f;
+      --dark: #070d18;
+      --dark2: #0b1525;
+      --dark3: #0f1c30;
+      --ice: #00d4ff;
+      --ice2: #00a8d6;
+      --ice3: #7ee8ff;
+      --ice-glow: rgba(0,212,255,0.15);
+      --ice-border: rgba(0,212,255,0.12);
+      --text: #cde8f2;
+      --text-dim: #6a9ab5;
+      --text-dimmer: #3a6a85;
+      --white: #f0f8ff;
+      --gold: #ffd166;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--black);
+      color: var(--text);
+      font-family: 'Barlow', sans-serif;
+      font-weight: 300;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+    a { color: var(--ice); text-decoration: none; }
+
+    /* CANVAS */
+    #particles {
+      position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+      pointer-events: none; z-index: 0; opacity: 0.6;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      padding: 24px 60px;
+      transition: all 0.4s ease;
+    }
+    nav.scrolled {
+      background: rgba(4,8,15,0.96);
+      backdrop-filter: blur(24px);
+      border-bottom: 1px solid var(--ice-border);
+      padding: 14px 60px;
+    }
+    .nav-inner { max-width: 1280px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .nav-logo { display: flex; align-items: center; gap: 12px; }
+    .nav-logo img { height: 42px; width: auto; }
+    .nav-logo-text { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 3px; color: var(--white); }
+    .nav-logo-text span { color: var(--ice); }
+    .nav-links { display: flex; gap: 28px; list-style: none; align-items: center; }
+    .nav-links a {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px; letter-spacing: 2.5px;
+      text-transform: uppercase; color: var(--text-dim);
+      transition: color 0.3s;
+    }
+    .nav-links a:hover { color: var(--ice); }
+    .nav-cta {
+      background: var(--ice); color: var(--black) !important;
+      padding: 8px 18px; border-radius: 3px;
+      font-weight: 600 !important;
+    }
+    .nav-cta:hover { background: var(--ice3) !important; color: var(--black) !important; }
+    .nav-mobile-btn {
+      display: none; background: none;
+      border: 1px solid var(--ice-border); color: var(--ice);
+      padding: 8px 12px; cursor: pointer; font-size: 18px; border-radius: 3px;
+    }
+
+    /* CONTAINER */
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 60px; position: relative; z-index: 1; }
+
+    /* SECTION */
+    section { padding: 110px 0; position: relative; z-index: 1; }
+
+    /* HERO */
+    #hero {
+      min-height: 100vh; display: flex; align-items: center;
+      padding-top: 160px; text-align: center;
+      background: radial-gradient(ellipse 80% 60% at 50% 40%, rgba(0,212,255,0.06) 0%, transparent 70%);
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      border: 1px solid var(--ice-border); border-radius: 20px;
+      padding: 6px 16px; margin-bottom: 28px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+      color: var(--ice); background: rgba(0,212,255,0.04);
+    }
+    .hero-badge::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--ice); animation: pulse 2s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.4;transform:scale(0.8)} }
+    .hero-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(60px, 9vw, 140px);
+      line-height: 0.88;
+      color: var(--white);
+      letter-spacing: 2px;
+    }
+    .hero-title .accent { color: var(--ice); }
+    .hero-title .line2 { display: block; color: var(--text-dim); font-size: clamp(36px,5vw,80px); }
+    .hero-sub {
+      margin: 28px auto 0; max-width: 600px;
+      color: var(--text-dim); font-size: 1.05rem; line-height: 1.7;
+    }
+    .hero-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 36px; }
+    .btn-primary {
+      background: var(--ice); color: var(--black);
+      padding: 14px 30px; border-radius: 3px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 13px; letter-spacing: 2px; font-weight: 700;
+      text-transform: uppercase;
+      transition: all 0.3s;
+      box-shadow: 0 0 30px rgba(0,212,255,0.2);
+    }
+    .btn-primary:hover { background: var(--ice3); transform: translateY(-2px); box-shadow: 0 0 50px rgba(0,212,255,0.3); }
+    .btn-ghost {
+      background: transparent;
+      border: 1px solid var(--ice-border);
+      color: var(--text-dim);
+      padding: 14px 30px; border-radius: 3px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 13px; letter-spacing: 2px;
+      text-transform: uppercase;
+      transition: all 0.3s;
+    }
+    .btn-ghost:hover { border-color: var(--ice); color: var(--ice); }
+    .hero-stats {
+      display: flex; gap: 48px; justify-content: center; flex-wrap: wrap;
+      margin-top: 64px; padding-top: 48px;
+      border-top: 1px solid var(--ice-border);
+    }
+    .stat-item { text-align: center; }
+    .stat-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 48px; color: var(--ice); line-height: 1;
+    }
+    .stat-label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px; letter-spacing: 2px;
+      text-transform: uppercase; color: var(--text-dim);
+      margin-top: 4px;
+    }
+
+    /* SECTION TITLES */
+    .section-tag {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 10px; letter-spacing: 4px; text-transform: uppercase;
+      color: var(--ice); margin-bottom: 12px;
+      display: flex; align-items: center; gap: 12px;
+    }
+    .section-tag::before { content: ''; width: 30px; height: 1px; background: var(--ice); }
+    .section-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(32px, 4vw, 52px);
+      color: var(--white); letter-spacing: 1px; line-height: 1;
+    }
+
+    /* SERVICES */
+    #services { background: var(--dark); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1px;
+      margin-top: 48px;
+      border: 1px solid var(--ice-border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .service-card {
+      background: var(--dark2);
+      padding: 40px;
+      transition: background 0.3s;
+      position: relative;
+    }
+    .service-card:hover { background: var(--dark3); }
+    .service-card::after {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--ice), transparent);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .service-card:hover::after { opacity: 1; }
+    .service-icon {
+      font-size: 32px; margin-bottom: 20px; display: block;
+    }
+    .service-card h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 24px; color: var(--white); letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+    .service-card p { color: var(--text-dim); line-height: 1.7; margin-bottom: 20px; }
+    .service-link {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+      color: var(--ice);
+      display: flex; align-items: center; gap: 8px;
+      transition: gap 0.3s;
+    }
+    .service-link:hover { gap: 14px; }
+    .service-link::after { content: '→'; }
+
+    /* SECTEURS */
+    .secteurs-flex { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
+    .secteur-tag {
+      border: 1px solid var(--ice-border);
+      padding: 10px 22px; border-radius: 3px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
+      color: var(--text-dim);
+      transition: all 0.3s;
+    }
+    .secteur-tag:hover { border-color: var(--ice); color: var(--ice); background: var(--ice-glow); }
+
+    /* TEMOIGNAGES */
+    #temoignages { background: var(--dark); }
+    .reviews-header {
+      display: flex; align-items: flex-end; justify-content: space-between;
+      margin-bottom: 40px; flex-wrap: wrap; gap: 20px;
+    }
+    .rating-badge {
+      display: flex; align-items: center; gap: 12px;
+      background: var(--dark2); border: 1px solid var(--ice-border);
+      padding: 12px 20px; border-radius: 6px;
+    }
+    .rating-stars { color: var(--gold); font-size: 20px; letter-spacing: 2px; }
+    .rating-score {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 36px; color: var(--white); line-height: 1;
+    }
+    .rating-count { color: var(--text-dim); font-size: 0.85rem; }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .review-card {
+      background: var(--dark2);
+      border: 1px solid var(--ice-border);
+      border-radius: 6px;
+      padding: 24px;
+      transition: border-color 0.3s;
+    }
+    .review-card:hover { border-color: rgba(0,212,255,0.25); }
+    .review-stars { color: var(--gold); margin-bottom: 12px; font-size: 14px; }
+    .review-text { color: var(--text-dim); font-size: 0.95rem; line-height: 1.7; margin-bottom: 16px; font-style: italic; }
+    .review-author { font-weight: 600; color: var(--text); font-size: 0.9rem; }
+
+    /* CLIENTS */
+    #clients { overflow: hidden; padding: 80px 0; }
+    .clients-label {
+      text-align: center; margin-bottom: 40px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+      color: var(--text-dimmer);
+    }
+    .clients-track {
+      display: flex; gap: 60px; align-items: center;
+      animation: scroll-track 20s linear infinite;
+      width: max-content;
+    }
+    .clients-track:hover { animation-play-state: paused; }
+    @keyframes scroll-track {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+    .client-logo {
+      height: 44px; width: auto;
+      filter: grayscale(100%) brightness(0.5);
+      transition: filter 0.3s;
+      flex-shrink: 0;
+    }
+    .client-logo:hover { filter: grayscale(0%) brightness(1); }
+
+    /* CONTACT */
+    #contact { background: var(--dark); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 360px; gap: 40px; margin-top: 48px; align-items: start; }
+    .form-wrap {
+      background: var(--dark2);
+      border: 1px solid var(--ice-border);
+      border-radius: 8px;
+      padding: 36px;
+    }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-group { margin-bottom: 16px; }
+    label {
+      display: block; font-size: 11px;
+      letter-spacing: 1.5px; text-transform: uppercase;
+      color: var(--text-dim); margin-bottom: 8px;
+      font-family: 'Barlow Condensed', sans-serif;
+    }
+    input, textarea, select {
+      width: 100%; padding: 12px 16px;
+      border-radius: 4px;
+      border: 1px solid rgba(255,255,255,0.06);
+      background: rgba(0,0,0,0.3);
+      color: var(--text);
+      font-size: 0.95rem;
+      font-family: 'Barlow', sans-serif;
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: rgba(0,212,255,0.3);
+      box-shadow: 0 0 0 3px rgba(0,212,255,0.06);
+    }
+    select option { background: var(--dark2); }
+    textarea { resize: vertical; }
+    .btn-submit {
+      width: 100%; padding: 14px;
+      background: var(--ice); color: var(--black);
+      border: none; cursor: pointer;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 18px; letter-spacing: 2px;
+      border-radius: 4px;
+      transition: all 0.3s;
+      box-shadow: 0 0 20px rgba(0,212,255,0.15);
+    }
+    .btn-submit:hover { background: var(--ice3); box-shadow: 0 0 40px rgba(0,212,255,0.25); }
+    .contact-aside { display: flex; flex-direction: column; gap: 16px; }
+    .aside-block {
+      background: var(--dark2);
+      border: 1px solid var(--ice-border);
+      border-radius: 6px;
+      padding: 24px;
+    }
+    .aside-block h4 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+      color: var(--text-dimmer); margin-bottom: 10px;
+    }
+    .aside-block .value { font-size: 1.05rem; font-weight: 600; color: var(--ice); }
+    .aside-block .note { color: var(--text-dim); font-size: 0.9rem; margin-top: 4px; }
+    .whatsapp-btn {
+      display: flex; align-items: center; gap: 10px;
+      background: #25d366;
+      color: #fff !important;
+      padding: 12px 20px; border-radius: 6px;
+      font-weight: 600;
+      transition: background 0.3s;
+      justify-content: center;
+    }
+    .whatsapp-btn:hover { background: #1ebe5a; }
+    .social-links { display: flex; gap: 12px; margin-top: 8px; }
+    .social-link {
+      flex: 1; text-align: center; padding: 10px;
+      border: 1px solid var(--ice-border); border-radius: 4px;
+      color: var(--text-dim);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase;
+      transition: all 0.3s;
+    }
+    .social-link:hover { border-color: var(--ice); color: var(--ice); }
+
+    /* FOOTER */
+    footer {
+      padding: 40px 0;
+      border-top: 1px solid var(--ice-border);
+      background: var(--black);
+    }
+    .footer-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 16px;
+    }
+    .footer-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 18px; letter-spacing: 3px; color: var(--text-dim);
+    }
+    .footer-logo span { color: var(--ice); }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a { color: var(--text-dimmer); font-size: 0.85rem; transition: color 0.3s; }
+    .footer-links a:hover { color: var(--ice); }
+    .footer-copy { color: var(--text-dimmer); font-size: 0.8rem; }
+
+    /* MAP */
+    .zone-map {
+      background: var(--dark2); border: 1px solid var(--ice-border);
+      border-radius: 8px; padding: 32px; margin-top: 40px;
+    }
+    .zone-list {
+      display: flex; gap: 12px; flex-wrap: wrap; margin-top: 16px;
+    }
+    .zone-item {
+      background: rgba(0,212,255,0.04);
+      border: 1px solid var(--ice-border);
+      padding: 8px 16px; border-radius: 3px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 12px; letter-spacing: 1px;
+      color: var(--text-dim);
+    }
+
+    /* FORM STATUS */
+    #form-status { padding: 8px 0; font-size: 0.9rem; color: var(--ice); }
+
+    /* HONEYPOT */
+    .hp { position: absolute; left: -9999px; top: auto; }
+
+    /* MOBILE */
+    @media (max-width: 960px) {
+      nav { padding: 16px 20px; }
+      nav.scrolled { padding: 12px 20px; }
+      .nav-links { display: none; }
+      .nav-links.open {
+        display: flex; flex-direction: column;
+        position: absolute; top: 100%; left: 0; right: 0;
+        background: rgba(4,8,15,0.98);
+        padding: 20px; border-bottom: 1px solid var(--ice-border);
+        gap: 16px;
+      }
+      .nav-links.open a { font-size: 14px; }
+      .nav-mobile-btn { display: block; }
+      .container { padding: 0 20px; }
+      .services-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      section { padding: 70px 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+  </style>
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <nav id="navbar" role="navigation" aria-label="Navigation principale">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo" aria-label="Cryo Cleaning accueil">
+        <img src="/images/logo-cryo.png" alt="Logo Cryo Cleaning" />
+        <span class="nav-logo-text">CRYO <span>CLEANING</span></span>
+      </a>
+      <button class="nav-mobile-btn" aria-label="Menu" aria-expanded="false" aria-controls="main-nav">☰</button>
+      <ul id="main-nav" class="nav-links" role="menubar">
+        <li><a role="menuitem" href="/services/cryogenique-industriel.html">Services</a></li>
+        <li><a role="menuitem" href="/secteurs/industrie.html">Secteurs</a></li>
+        <li><a role="menuitem" href="/realisations.html">Réalisations</a></li>
+        <li><a role="menuitem" href="/temoignages.html">Avis</a></li>
+        <li><a role="menuitem" href="/faq.html">FAQ</a></li>
+        <li><a role="menuitem" href="#contact" class="nav-cta">Devis gratuit</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main" tabindex="-1">
+
+    <!-- HERO -->
+    <section id="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-badge">Grand Ouest — Erdre-en-Anjou (49)</div>
+        <h1 id="hero-title" class="hero-title">
+          NETTOYAGE <span class="accent">CRYOGÉNIQUE</span>
+          <span class="line2">&amp; AÉROGOMMAGE</span>
+        </h1>
+        <p class="hero-sub">Spécialiste du nettoyage industriel, automobile et patrimonial. Sans eau. Sans produits chimiques. Interventions rapides dans tout le Grand Ouest.</p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn-primary">Devis gratuit sous 24h</a>
+          <a href="/services/cryogenique-industriel.html" class="btn-ghost">Nos services</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div class="stat-item" role="listitem">
+            <div class="stat-num">5★</div>
+            <div class="stat-label">Note Google</div>
+          </div>
+          <div class="stat-item" role="listitem">
+            <div class="stat-num">24H</div>
+            <div class="stat-label">Réponse devis</div>
+          </div>
+          <div class="stat-item" role="listitem">
+            <div class="stat-num">0</div>
+            <div class="stat-label">Résidu chimique</div>
+          </div>
+          <div class="stat-item" role="listitem">
+            <div class="stat-num">4</div>
+            <div class="stat-label">Régions couvertes</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-tag">Expertise</div>
+        <h2 id="services-title" class="section-title">NOS SERVICES</h2>
+        <div class="services-grid" role="list">
+          <article class="service-card" role="listitem">
+            <span class="service-icon" aria-hidden="true">❄️</span>
+            <h3>Cryogénique Industriel</h3>
+            <p>Nettoyage sans eau ni produits chimiques pour machines, lignes de production, moules et convoyeurs. Réduction maximale des arrêts machine.</p>
+            <a href="/services/cryogenique-industriel.html" class="service-link" aria-label="Service nettoyage cryogénique industriel">En savoir plus</a>
+          </article>
+          <article class="service-card" role="listitem">
+            <span class="service-icon" aria-hidden="true">🔧</span>
+            <h3>Cryogénique Automobile</h3>
+            <p>Décapage et nettoyage de moteurs, boîtes et pièces sensibles sans abrasion ni démontage complet. Solution idéale pour ateliers.</p>
+            <a href="/services/cryogenique-automobile.html" class="service-link" aria-label="Service nettoyage cryogénique automobile">En savoir plus</a>
+          </article>
+          <article class="service-card" role="listitem">
+            <span class="service-icon" aria-hidden="true">🏛️</span>
+            <h3>Aérogommage</h3>
+            <p>Décapage doux et contrôlé pour bois, pierre et métal. Idéal pour la restauration de façades, monuments et mobilier ancien.</p>
+            <a href="/services/aerogommage.html" class="service-link" aria-label="Service aérogommage">En savoir plus</a>
+          </article>
+          <article class="service-card" role="listitem">
+            <span class="service-icon" aria-hidden="true">🚨</span>
+            <h3>Interventions Sinistre</h3>
+            <p>Interventions rapides après incendie, dégât des eaux ou pollution. Coordination assurance possible. Remise en service accélérée.</p>
+            <a href="/services/interventions-sinistre.html" class="service-link" aria-label="Service interventions sinistre">En savoir plus</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTEURS -->
+    <section id="secteurs" aria-labelledby="secteurs-title">
+      <div class="container">
+        <div class="section-tag">Domaines</div>
+        <h2 id="secteurs-title" class="section-title">SECTEURS D'INTERVENTION</h2>
+        <p style="color: var(--text-dim); margin-top: 14px; max-width: 560px;">Solutions adaptées à chaque secteur, de l'industrie lourde à la restauration patrimoniale.</p>
+        <div class="secteurs-flex">
+          <a href="/secteurs/industrie.html" class="secteur-tag">Industrie</a>
+          <a href="/secteurs/agroalimentaire.html" class="secteur-tag">Agroalimentaire</a>
+          <a href="/secteurs/automobile.html" class="secteur-tag">Automobile</a>
+          <a href="/secteurs/patrimoine.html" class="secteur-tag">Patrimoine &amp; Restauration</a>
+        </div>
+        <div class="zone-map" role="region" aria-label="Zone d'intervention">
+          <div class="section-tag">Zone géographique</div>
+          <p style="color: var(--text-dim); margin: 8px 0 0;">Basés à Erdre-en-Anjou (49), nous intervenons dans tout le Grand Ouest :</p>
+          <div class="zone-list">
+            <span class="zone-item">Pays de la Loire</span>
+            <span class="zone-item">Bretagne</span>
+            <span class="zone-item">Normandie</span>
+            <span class="zone-item">Nouvelle-Aquitaine</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEMOIGNAGES -->
+    <section id="temoignages" aria-labelledby="temoignages-title">
+      <div class="container">
+        <div class="reviews-header">
+          <div>
+            <div class="section-tag">Avis Google</div>
+            <h2 id="temoignages-title" class="section-title">ILS NOUS FONT CONFIANCE</h2>
+          </div>
+          <div class="rating-badge" role="img" aria-label="Note 5 sur 5 — 8 avis Google">
+            <div>
+              <div class="rating-stars">★★★★★</div>
+              <div class="rating-count">8 avis Google</div>
+            </div>
+            <div class="rating-score">5.0</div>
+          </div>
+        </div>
+        <div class="reviews-grid" role="list">
+          <article class="review-card" role="listitem">
+            <div class="review-stars" aria-label="5 étoiles">★★★★★</div>
+            <p class="review-text">« Travail de qualité, rapide et prix ultra compétitif. »</p>
+            <div class="review-author">Jean Lombard</div>
+          </article>
+          <article class="review-card" role="listitem">
+            <div class="review-stars" aria-label="5 étoiles">★★★★★</div>
+            <p class="review-text">« Service rapide et efficace, mention spéciale pour la bonne humeur. »</p>
+            <div class="review-author">Maxim ACDC</div>
+          </article>
+          <article class="review-card" role="listitem">
+            <div class="review-stars" aria-label="5 étoiles">★★★★★</div>
+            <p class="review-text">« Très professionnel avec un bon rapport qualité-prix. »</p>
+            <div class="review-author">Kévin Motrieux</div>
+          </article>
+          <article class="review-card" role="listitem">
+            <div class="review-stars" aria-label="5 étoiles">★★★★★</div>
+            <p class="review-text">« Réactivité et excellents conseils sur le ponçage avant peinture. »</p>
+            <div class="review-author">Pauline Ragot</div>
+          </article>
+          <article class="review-card" role="listitem">
+            <div class="review-stars" aria-label="5 étoiles">★★★★★</div>
+            <p class="review-text">« Professionnel consciencieux et à l'écoute des besoins. »</p>
+            <div class="review-author">Jérémy Dubuisson</div>
+          </article>
+          <article class="review-card" role="listitem">
+            <div class="review-stars" aria-label="5 étoiles">★★★★★</div>
+            <p class="review-text">« Très sérieux, travail rapide et bien fait. »</p>
+            <div class="review-author">Ludovic Grelier</div>
+          </article>
+          <article class="review-card" role="listitem">
+            <div class="review-stars" aria-label="5 étoiles">★★★★★</div>
+            <p class="review-text">« Investissement et sérieux garantis. »</p>
+            <div class="review-author">Manon Herault</div>
+          </article>
+          <article class="review-card" role="listitem">
+            <div class="review-stars" aria-label="5 étoiles">★★★★★</div>
+            <p class="review-text">« Professionnel impliqué dans son travail. »</p>
+            <div class="review-author">Marine Courmartin</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENTS -->
+    <section id="clients" aria-labelledby="clients-title">
+      <div class="container" style="overflow:visible">
+        <p class="clients-label" id="clients-title">Ils nous ont fait confiance</p>
+        <div style="overflow: hidden; mask-image: linear-gradient(90deg, transparent 0%, black 10%, black 90%, transparent 100%);">
+          <div class="clients-track" aria-label="Logos partenaires">
+            <img src="/images/logos/w41-environnement.jpg" alt="W41 Environnement" class="client-logo" />
+            <img src="/images/logos/lisakolor.jpg" alt="LisaKolor" class="client-logo" />
+            <img src="/images/logos/agripower.jpg" alt="AgriPower France" class="client-logo" />
+            <img src="/images/logos/hutchinson.jpg" alt="Hutchinson" class="client-logo" />
+            <!-- Duplicate for seamless loop -->
+            <img src="/images/logos/w41-environnement.jpg" alt="W41 Environnement" class="client-logo" aria-hidden="true" />
+            <img src="/images/logos/lisakolor.jpg" alt="LisaKolor" class="client-logo" aria-hidden="true" />
+            <img src="/images/logos/agripower.jpg" alt="AgriPower France" class="client-logo" aria-hidden="true" />
+            <img src="/images/logos/hutchinson.jpg" alt="Hutchinson" class="client-logo" aria-hidden="true" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-tag">Nous contacter</div>
+        <h2 id="contact-title" class="section-title">DEMANDEZ VOTRE DEVIS</h2>
+        <p style="color: var(--text-dim); margin-top: 12px;">Réponse garantie sous 24h. Basés à Erdre-en-Anjou, intervenons dans tout le Grand Ouest.</p>
+
+        <div class="contact-grid">
+          <form id="devis-form" class="form-wrap" action="https://formspree.io/f/xkopgbgq" method="POST" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Nom et prénom *</label>
+                <input id="name" name="name" type="text" required placeholder="Votre nom" autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="phone">Téléphone *</label>
+                <input id="phone" name="phone" type="tel" required placeholder="07 00 00 00 00" autocomplete="tel" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input id="email" name="email" type="email" required placeholder="votre@email.fr" autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="service">Service souhaité *</label>
+              <select id="service" name="service" required>
+                <option value="">Sélectionnez un service</option>
+                <option value="cryogenique-industriel">Cryogénique industriel</option>
+                <option value="cryogenique-automobile">Cryogénique automobile</option>
+                <option value="aerogommage">Aérogommage</option>
+                <option value="interventions-sinistre">Intervention sinistre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Description de l'intervention</label>
+              <textarea id="message" name="message" rows="4" placeholder="Décrivez brièvement votre besoin (surface, type de machine, contexte…)"></textarea>
+            </div>
+            <div class="hp" aria-hidden="true"><label>Ne pas remplir</label><input name="website" tabindex="-1" autocomplete="off" /></div>
+            <button type="submit" class="btn-submit">ENVOYER MA DEMANDE</button>
+            <div id="form-status" role="status" aria-live="polite"></div>
+            <p style="color: var(--text-dimmer); font-size: 0.8rem; margin-top: 12px;">Données traitées conformément à notre <a href="/politique-confidentialite.html" style="color: var(--text-dim)">politique de confidentialité</a>.</p>
+          </form>
+
+          <aside class="contact-aside" aria-label="Coordonnées">
+            <div class="aside-block">
+              <h4>Téléphone</h4>
+              <a href="tel:0767472021" class="value">07 67 47 20 21</a>
+              <p class="note">Lun–Ven · 8h–18h</p>
+            </div>
+            <div class="aside-block">
+              <h4>Email</h4>
+              <a href="/cdn-cgi/l/email-protection#caa9a5a4beaba9be8aa9b8b3a5a9a6afaba4a3a4ade4acb8" class="value" style="font-size: 0.95rem;"><span class="__cf_email__" data-cfemail="c3a0acadb7a2a0b783a0b1baaca0afa6a2adaaada4eda5b1">[email&#160;protected]</span></a>
+            </div>
+            <div class="aside-block">
+              <h4>Adresse</h4>
+              <p style="color: var(--text); font-size: 0.95rem;">ZA du Grand Moulin<br/>49220 Erdre-en-Anjou</p>
+            </div>
+            <a href="https://wa.me/33767472021" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Contacter par WhatsApp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              WhatsApp
+            </a>
+            <div class="aside-block" style="padding: 16px 24px;">
+              <h4>Réseaux sociaux</h4>
+              <div class="social-links">
+                <a href="https://instagram.com/Cryo.Cleaning" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram Cryo Cleaning">Instagram</a>
+                <a href="https://facebook.com/cryo.cleaning" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook Cryo Cleaning">Facebook</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">CRYO <span>CLEANING</span></span>
+        <div class="footer-links">
+          <a href="/mentions-legales.html">Mentions légales</a>
+          <a href="/politique-confidentialite.html">Confidentialité</a>
+          <a href="/sitemap.xml">Sitemap</a>
+        </div>
+        <p class="footer-copy">© 2025 Cryo Cleaning · SIREN 929 755 189</p>
+      </div>
+    </div>
+  </footer>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  // Nav scroll
+  (function(){
+    const nav = document.getElementById('navbar');
+    window.addEventListener('scroll', ()=> nav.classList.toggle('scrolled', window.scrollY > 50), {passive:true});
+  })();
+
+  // Mobile menu
+  (function(){
+    const btn = document.querySelector('.nav-mobile-btn');
+    const links = document.getElementById('main-nav');
+    if(!btn) return;
+    btn.addEventListener('click', ()=>{
+      const open = links.classList.toggle('open');
+      btn.innerHTML = open ? '✕' : '☰';
+      btn.setAttribute('aria-expanded', open);
+    });
+  })();
+
+  // Particles
+  (function(){
+    const canvas = document.getElementById('particles');
+    if(!canvas) return;
+    const ctx = canvas.getContext('2d');
+    let pts=[], W=0, H=0;
+    function resize(){
+      W = canvas.width = window.innerWidth;
+      H = canvas.height = window.innerHeight;
+      const n = W < 768 ? 25 : 60;
+      pts = Array.from({length:n}, ()=>({
+        x: Math.random()*W, y: Math.random()*H,
+        vx: (Math.random()-.5)*.35, vy: (Math.random()-.5)*.35
+      }));
+    }
+    window.addEventListener('resize', resize, {passive:true}); resize();
+    function draw(){
+      ctx.clearRect(0,0,W,H);
+      ctx.fillStyle = 'rgba(0,212,255,0.3)';
+      for(const p of pts){
+        p.x += p.vx; p.y += p.vy;
+        if(p.x < 0 || p.x > W) p.vx *= -1;
+        if(p.y < 0 || p.y > H) p.vy *= -1;
+        ctx.beginPath(); ctx.arc(p.x, p.y, 1.2, 0, Math.PI*2); ctx.fill();
+      }
+      requestAnimationFrame(draw);
+    }
+    draw();
+  })();
+
+  // Form
+  (function(){
+    const form = document.getElementById('devis-form');
+    const status = document.getElementById('form-status');
+    if(!form) return;
+    form.addEventListener('submit', async e => {
+      e.preventDefault();
+      const hp = form.querySelector('[name="website"]');
+      if(hp && hp.value.trim()) return;
+      status.textContent = 'Envoi en cours…';
+      try {
+        const res = await fetch(form.action, {method:'POST', body: new FormData(form), headers:{'Accept':'application/json'}});
+        if(res.ok){ status.textContent = '✓ Merci — votre demande a bien été envoyée. Nous répondons sous 24h.';

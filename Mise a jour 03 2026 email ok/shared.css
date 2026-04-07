@@ -1,0 +1,38 @@
+/* shared.css - Cryo Cleaning */
+:root{--black:#04080f;--dark:#070d18;--dark2:#0b1525;--ice:#00d4ff;--ice2:#00a8d6;--ice3:#7ee8ff;--ice-border:rgba(0,212,255,0.12);--ice-glow:rgba(0,212,255,0.08);--text:#cde8f2;--text-dim:#6a9ab5;--text-dimmer:#3a6a85;--white:#f0f8ff;--gold:#ffd166}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--text);font-family:'Barlow',sans-serif;font-weight:300;line-height:1.6;overflow-x:hidden}
+a{color:var(--ice);text-decoration:none}
+.container{max-width:1280px;margin:0 auto;padding:0 60px}
+nav{background:rgba(4,8,15,0.97);backdrop-filter:blur(20px);border-bottom:1px solid var(--ice-border);padding:14px 0;position:sticky;top:0;z-index:100}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.nav-logo{display:flex;align-items:center;gap:10px}
+.nav-logo img{height:36px;width:auto}
+.nav-logo-text{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:3px;color:var(--white)}
+.nav-logo-text span{color:var(--ice)}
+.btn-cta{background:var(--ice);color:var(--black);padding:9px 20px;border-radius:3px;font-family:'Barlow Condensed',sans-serif;font-size:12px;letter-spacing:2px;font-weight:700;text-transform:uppercase;transition:background .3s}
+.btn-cta:hover{background:var(--ice3)}
+.btn-primary{display:inline-block;background:var(--ice);color:var(--black);padding:12px 26px;border-radius:3px;font-family:'Barlow Condensed',sans-serif;font-size:13px;letter-spacing:2px;font-weight:700;text-transform:uppercase;transition:all .3s;border:none;cursor:pointer}
+.btn-primary:hover{background:var(--ice3);transform:translateY(-2px)}
+.btn-ghost{display:inline-block;border:1px solid var(--ice-border);color:var(--text-dim);padding:12px 26px;border-radius:3px;font-family:'Barlow Condensed',sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;transition:all .3s}
+.btn-ghost:hover{border-color:var(--ice);color:var(--ice)}
+main{padding:60px 0}
+h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(36px,5vw,64px);color:var(--white);letter-spacing:1px;margin-bottom:12px}
+h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(24px,3vw,36px);color:var(--white);letter-spacing:1px;margin:32px 0 12px}
+h3{font-size:1.1rem;font-weight:600;color:var(--text);margin:20px 0 8px}
+p{color:var(--text-dim);line-height:1.7;margin-bottom:12px}
+ul,ol{margin-left:20px;color:var(--text-dim);line-height:1.8}
+.lead{font-size:1.1rem;color:var(--text-dim);margin-bottom:24px;max-width:640px}
+.card{background:var(--dark2);border:1px solid var(--ice-border);border-radius:8px;padding:28px}
+.section-tag{font-family:'Barlow Condensed',sans-serif;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--ice);margin-bottom:8px;display:flex;align-items:center;gap:10px}
+.section-tag::before{content:'';width:24px;height:1px;background:var(--ice)}
+label{display:block;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--text-dim);margin-bottom:6px;font-family:'Barlow Condensed',sans-serif;margin-top:12px}
+input,textarea,select{width:100%;padding:11px 14px;border-radius:4px;border:1px solid rgba(255,255,255,0.06);background:rgba(0,0,0,0.3);color:var(--text);font-size:.95rem;font-family:'Barlow',sans-serif;transition:border-color .3s}
+input:focus,textarea:focus,select:focus{outline:none;border-color:rgba(0,212,255,0.3);box-shadow:0 0 0 3px rgba(0,212,255,0.05)}
+select option{background:var(--dark2)}
+.hp{position:absolute;left:-9999px}
+footer{padding:32px 0;border-top:1px solid var(--ice-border);text-align:center;color:var(--text-dimmer);font-size:.85rem}
+footer a{color:var(--text-dimmer);margin:0 10px}
+footer a:hover{color:var(--ice)}
+@media(max-width:768px){.container{padding:0 20px}h1{font-size:36px}}

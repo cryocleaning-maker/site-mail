@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Nettoyage Cryogénique Automobile — Cryo Cleaning</title>
+  <meta name="description" content="Nettoyage cryogénique pour moteurs, boîtes et pièces automobiles. Décapage sans abrasion, sans démontage complet. Devis rapide." />
+  <link rel="canonical" href="https://www.cryocleaning.fr/services/cryogenique-automobile" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;600&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/shared.css" />
+  <style>.page-hero{background:linear-gradient(135deg,var(--dark) 0%,var(--dark2) 100%);border-bottom:1px solid var(--ice-border);padding:60px 0 50px}.feature-list{list-style:none;margin:0}.feature-list li{padding:10px 0;border-bottom:1px solid var(--ice-border);color:var(--text-dim);display:flex;align-items:center;gap:10px}.feature-list li::before{content:'→';color:var(--ice);flex-shrink:0}.two-col{display:grid;grid-template-columns:1fr 360px;gap:32px;align-items:start;margin-top:32px}@media(max-width:900px){.two-col{grid-template-columns:1fr}}</style>
+</head>
+<body>
+  <nav><div class="container"><div class="nav-inner">
+    <a href="/index.html" class="nav-logo"><img src="/images/logo-cryo.png" alt="Cryo Cleaning" /><span class="nav-logo-text">CRYO <span>CLEANING</span></span></a>
+    <a href="/index.html#contact" class="btn-cta">Devis gratuit</a>
+  </div></div></nav>
+  <div class="page-hero"><div class="container">
+    <div class="section-tag">Services</div>
+    <h1>Cryogénique Automobile</h1>
+    <p class="lead">Décapage et nettoyage de moteurs, boîtes et pièces sensibles sans abrasion ni démontage complet. Solution optimale pour ateliers.</p>
+    <a href="/index.html#contact" class="btn-primary">Devis gratuit</a>
+    <a href="tel:0767472021" class="btn-ghost" style="margin-left:12px">07 67 47 20 21</a>
+  </div></div>
+  <main><div class="container"><div class="two-col">
+    <article>
+      <h2>Applications automobiles</h2>
+      <ul class="feature-list">
+        <li>Nettoyage de moteurs et culasses</li>
+        <li>Décapage de pièces avant peinture ou traitement</li>
+        <li>Nettoyage d'outillage et moules de fonderie</li>
+        <li>Dégraissage de boîtes de vitesse</li>
+        <li>Nettoyage de carrosseries et châssis</li>
+      </ul>
+      <h2>Pourquoi le cryogénique pour l'auto ?</h2>
+      <p>Le procédé cryogénique est non abrasif et ne laisse aucune humidité. Il préserve les composants électroniques sensibles, les joints et les revêtements. Résultat : pièces propres, prêtes pour le contrôle ou le remontage.</p>
+      <h2>Précautions &amp; sécurité</h2>
+      <p>Nos techniciens évaluent chaque pièce avant intervention. Les composants électroniques sensibles sont protégés. Intervention rapide, sans démontage complet.</p>
+      <h2>Formule atelier</h2>
+      <p>Nous proposons un diagnostic sur site et un devis personnalisé. Contactez-nous pour un RDV atelier dans le Grand Ouest.</p>
+    </article>
+    <aside>
+      <div class="card">
+        <div class="section-tag">Devis atelier</div>
+        <form action="/api/devis" method="POST" novalidate>
+          <label for="name-a">Nom *</label><input id="name-a" name="name" required placeholder="Votre nom" />
+          <label for="phone-a">Téléphone *</label><input id="phone-a" name="phone" type="tel" required placeholder="07 00 00 00 00" />
+          <label for="email-a">Email *</label><input id="email-a" name="email" type="email" required />
+          <input type="hidden" name="service" value="cryogenique-automobile" />
+          <div class="hp"><input name="website" tabindex="-1" autocomplete="off" /></div>
+          <div style="margin-top:16px"><button class="btn-primary" type="submit" style="width:100%">Demander un devis</button></div>
+        </form>
+        <p style="margin-top:16px;font-size:.9rem">Tel : <a href="tel:0767472021" style="color:var(--ice)">07 67 47 20 21</a></p>
+      </div>
+    </aside>
+  </div></div></main>
+  <footer><div class="container"><p>© 2025 Cryo Cleaning · <a href="/index.html">Accueil</a> · <a href="/mentions-legales.html">Mentions légales</a></p></div></footer>
+</body>
+</html>
